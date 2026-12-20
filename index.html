@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Нарек Казарян — AI-мультфильмы для брендов</title>
+<meta name="description" content="Снимаю AI-мультфильмы для брендов и бизнеса: сценарий, персонажи, анимация, голоса, музыка и монтаж.">
+<meta property="og:title" content="Нарек Казарян — AI-мультфильмы для брендов">
+<meta property="og:description" content="Сценарий, персонажи, анимация, голоса и музыка. Под ключ.">
+<meta property="og:image" content="https://narekghazaryan-ai.github.io/media/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--night:#141c2e;--deep:#0e1422;--snow:#ece8df;--mist:#9ea7b8;--gold:#d9b56e;--brick:#9a4a36;--line:rgba(236,232,223,.14)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--snow);font:400 17px/1.6 "Golos Text",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+/* hero: a film frame */
+.hero{position:relative;height:100svh;min-height:560px;background:#000;overflow:hidden}
+.hero video,.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:before,.hero:after{content:"";position:absolute;left:0;right:0;height:9vh;background:#000;z-index:2}
+.hero:before{top:0}.hero:after{bottom:0}
+.hero .shade{position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(10,14,25,.82) 0%,rgba(10,14,25,.35) 55%,rgba(10,14,25,0) 80%)}
+.hero .tag{position:absolute;top:calc(9vh + 22px);left:28px;z-index:3;font:500 15px/1 "Golos Text";color:rgba(236,232,223,.55)}
+.hero .copy{position:absolute;z-index:3;left:0;right:0;top:42%;transform:translateY(-50%)}
+.hero h1{font-size:clamp(44px,6.4vw,92px);max-width:13ch;text-wrap:balance}
+.hero p{max-width:30ch;font-size:clamp(17px,2vw,21px);color:rgba(236,232,223,.86);margin:22px 0 32px}
+.sub{position:absolute;z-index:3;left:0;right:0;bottom:calc(9vh + 26px);text-align:center;padding:0 24px;font:italic 500 clamp(17px,2.3vw,26px)/1.3 "Golos Text";color:var(--gold);text-shadow:0 2px 6px rgba(0,0,0,.9)}
+.btn{display:inline-block;padding:15px 26px;border-radius:2px;background:var(--gold);color:#1a1408;font-weight:600;text-decoration:none}
+.btn:hover{background:#e7c886}
+.btn.ghost{background:transparent;color:var(--snow);box-shadow:inset 0 0 0 1px rgba(236,232,223,.4);margin-left:10px}
+.btn.ghost:hover{box-shadow:inset 0 0 0 1px var(--gold)}
+section{padding:112px 0}
+h2{font-size:clamp(38px,5vw,60px);margin-bottom:24px}
+.lead{max-width:62ch;color:var(--mist);margin:0 0 48px}
+/* work */
+.film{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:40px;align-items:start}
+.player{position:relative;background:#000;aspect-ratio:16/9}
+.player video{width:100%;height:100%;display:block}
+.film h3{font-size:36px;margin-bottom:8px}
+.film .ep{color:var(--gold);font-size:15px;margin:0 0 18px}
+.film p{color:var(--mist);margin:0 0 14px;max-width:46ch}
+.made{margin:22px 0 0;padding:18px 0 0;border-top:1px solid var(--line);font-size:15px;color:var(--mist)}
+.made b{color:var(--snow);font-weight:500}
+.frames{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:40px}
+.frames img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.more{margin-top:34px;color:var(--mist)}
+/* offer */
+.offer{background:var(--deep)}
+.rows{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:40px;padding:34px 0;border-bottom:1px solid var(--line)}
+.row h3{font-size:32px}
+.row p{margin:0;color:var(--mist);max-width:56ch}
+/* process */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s}
+.steps li{position:relative;padding:34px 24px 0 0;border-top:1px solid var(--line);counter-increment:s}
+.steps li:before{content:counter(s);position:absolute;top:-17px;left:0;width:34px;height:34px;border-radius:50%;background:var(--night);border:1px solid var(--gold);color:var(--gold);font:600 15px/32px "Golos Text";text-align:center}
+.steps h3{font-size:26px;margin-bottom:10px}
+.steps p{margin:0;color:var(--mist);font-size:16px}
+.note{margin-top:48px;color:var(--mist);max-width:62ch}
+/* contact */
+.contact{position:relative;padding:140px 0;background:linear-gradient(rgba(14,20,34,.86),rgba(14,20,34,.92)),url(media/k24.jpg) center/cover}
+.contact h2{max-width:14ch}
+.mail{display:inline-block;font:500 clamp(20px,3vw,32px)/1.3 "Golos Text",sans-serif;color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(217,181,110,.4);margin:10px 0 30px;word-break:break-all}
+.mail:hover{border-color:var(--gold)}
+footer{padding:28px 0;color:var(--mist);font-size:14px;background:var(--deep)}
+@media (max-width:860px){.film,.row{grid-template-columns:1fr;gap:18px}.steps{grid-template-columns:1fr 1fr;row-gap:44px}.frames{grid-template-columns:1fr 1fr}.frames img:nth-child(3){display:none}section{padding:84px 0}}
+@media (max-width:520px){.hero .copy{top:46%}.sub{font-size:16px}.steps{grid-template-columns:1fr}.btn.ghost{margin:12px 0 0}.hero .shade{background:rgba(10,14,25,.6)}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <video id="hv" autoplay muted loop playsinline poster="media/hero.jpg"><source src="media/hero.mp4" type="video/mp4"></video>
+  <div class="shade"></div>
+  <span class="tag">@narek.ghazaryan.ai</span>
+  <div class="copy"><div class="wrap">
+    <h1>AI&#8209;мультфильмы для брендов</h1>
+    <p>Придумываю историю, рисую героев и оживляю их: с голосами, музыкой и монтажом. Вы получаете готовый фильм.</p>
+    <a class="btn" href="#contact">Обсудить проект</a><a class="btn ghost" href="#work">Смотреть работу</a>
+  </div></div>
+  <div class="sub">Знаете, как простая цветочница остановила человека из мафии?</div>
+</header>
+
+<main>
+<section id="work"><div class="wrap">
+  <h2>Последняя работа</h2>
+  <p class="lead">«Невысказанное» — мой мультсериал о Нью-Йорке 1924 года. Каждую серию я делаю целиком сам: от сценария до финальной склейки.</p>
+  <div class="film">
+    <div class="player"><video controls preload="none" playsinline poster="media/za-steklom.jpg"><source src="media/za-steklom.mp4" type="video/mp4"></video></div>
+    <div>
+      <h3>За стеклом</h3>
+      <p class="ep">Сезон 1, серия 2. 2 минуты 30 секунд</p>
+      <p>Человек из мафии приходит разбить витрину цветочной лавки. Хозяйка встаёт между ним и стеклом.</p>
+      <p>Около тридцати кадров, живая русская речь героев, рассказчик, своя музыкальная тема.</p>
+      <div class="made"><b>Что сделано мной:</b> сценарий, персонажи, кадры, анимация, голоса, музыка, субтитры, монтаж, обложка.</div>
+    </div>
+  </div>
+  <div class="frames">
+    <img src="media/k12.jpg" alt="Данте в цветочной лавке у витрины" loading="lazy">
+    <img src="media/k17.jpg" alt="Водитель в машине ждёт у лавки FIORE" loading="lazy">
+    <img src="media/k24.jpg" alt="Лючия у ночной витрины" loading="lazy">
+  </div>
+  <p class="more">Другие мультфильмы, включая комедию про Тора (почти 29 тысяч просмотров), — в <a href="https://www.instagram.com/narek.ghazaryan.ai/" target="_blank" rel="noopener">моём Instagram</a>.</p>
+</div></section>
+
+<section class="offer"><div class="wrap">
+  <h2>Что я сделаю для вас</h2>
+  <p class="lead">Не просто анимированные картинки, а история с героями, которую досматривают до конца.</p>
+  <div class="rows">
+    <div class="row"><h3>Рекламный мультфильм</h3><p>Короткий фильм на 1–2 минуты, где ваш продукт или место становится частью сюжета. Ювелирный, кофейня, ресторан, цветочный магазин — герои приходят к вам, а зритель запоминает.</p></div>
+    <div class="row"><h3>Ролики для маркетплейсов и соцсетей</h3><p>Вертикальные видео на 15–40 секунд для Reels, TikTok и карточек товара: один персонаж, понятный крючок в первые секунды, ваш товар в кадре.</p></div>
+    <div class="row"><h3>Мультсериал для бренда</h3><p>Свои постоянные герои и серии, которые выходят регулярно. Зрители ждут продолжения и привыкают к вашему бренду.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Как идёт работа</h2>
+  <p class="lead">На каждом шаге вы видите результат и вносите правки до того, как я перейду к следующему.</p>
+  <ol class="steps">
+    <li><h3>Сценарий</h3><p>Обсуждаем задачу и аудиторию, я пишу историю и реплики героев.</p></li>
+    <li><h3>Герои и кадры</h3><p>Рисую персонажей и каждый кадр. Вы утверждаете картинку до анимации.</p></li>
+    <li><h3>Анимация и голоса</h3><p>Оживляю кадры, герои говорят по-русски, подбираю музыку и звуки.</p></li>
+    <li><h3>Монтаж</h3><p>Собираю фильм, субтитры и обложку. Отдаю файлы для всех площадок.</p></li>
+  </ol>
+  <p class="note">Стоимость зависит от длины и сложности сюжета. Назову её после короткого разговора о вашей задаче.</p>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <h2>Расскажите, что вы хотите снять</h2>
+  <a class="mail" href="mailto:narekghazaryan0525@icloud.com">narekghazaryan0525@icloud.com</a><br>
+  <a class="btn" href="https://www.instagram.com/narek.ghazaryan.ai/" target="_blank" rel="noopener">Написать в Instagram</a>
+</div></section>
+</main>
+<footer><div class="wrap">Нарек Казарян, AI-режиссёр. Ереван</div></footer>
+<script>
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){const v=document.getElementById('hv');v.removeAttribute('autoplay');v.pause()}
+</script>
+</body>
+</html>
