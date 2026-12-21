@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Narek Ghazaryan — AI animated films for brands</title>
+<meta name="description" content="Narek Ghazaryan, AI film director based in Yerevan. Animated advertising films for brands and businesses, made with AI: story, script, voices and music, all done for you.">
+<link rel="alternate" hreflang="ru" href="https://narekghazaryan-ai.github.io/">
+<link rel="alternate" hreflang="hy" href="https://narekghazaryan-ai.github.io/hy/">
+<link rel="alternate" hreflang="en" href="https://narekghazaryan-ai.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://narekghazaryan-ai.github.io/">
+<link rel="canonical" href="https://narekghazaryan-ai.github.io/en/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Narek Ghazaryan","alternateName":["Нарек Казарян","Նարեկ Ղազարյան"],"jobTitle":"AI Creator","address":{"@type":"PostalAddress","addressLocality":"Yerevan","addressCountry":"AM"},"url":"https://narekghazaryan-ai.github.io/","email":"mailto:narekghazaryan0525@icloud.com","sameAs":["https://www.instagram.com/narek.ghazaryan.ai/"]}</script>
+<meta property="og:title" content="Narek Ghazaryan — AI animated films for brands">
+<meta property="og:description" content="Script, characters, animation, voices and music. All done for you.">
+<meta property="og:image" content="https://narekghazaryan-ai.github.io/media/hero.jpg?2">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--night:#141c2e;--deep:#0e1422;--snow:#ece8df;--mist:#9ea7b8;--gold:#d9b56e;--brick:#9a4a36;--line:rgba(236,232,223,.14)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--snow);font:400 17px/1.6 "Golos Text",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+/* hero: a film frame */
+.hero{position:relative;height:100svh;min-height:560px;background:#000;overflow:hidden}
+.hero video,.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:before,.hero:after{content:"";position:absolute;left:0;right:0;height:9vh;background:#000;z-index:2}
+.hero:before{top:0}.hero:after{bottom:0}
+.hero .shade{position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(10,14,25,.82) 0%,rgba(10,14,25,.35) 55%,rgba(10,14,25,0) 80%)}
+.hero .tag{position:absolute;top:calc(9vh + 22px);left:28px;z-index:3;font:500 15px/1 "Golos Text";color:rgba(236,232,223,.55)}
+.hero .copy{position:absolute;z-index:3;left:0;right:0;top:42%;transform:translateY(-50%)}
+.hero h1{font-size:clamp(44px,6.4vw,92px);max-width:13ch;text-wrap:balance}
+.hero p{max-width:30ch;font-size:clamp(17px,2vw,21px);color:rgba(236,232,223,.86);margin:22px 0 32px}
+.sub{position:absolute;z-index:3;left:0;right:0;bottom:calc(9vh + 26px);text-align:center;padding:0 24px;font:italic 500 clamp(17px,2.3vw,26px)/1.3 "Golos Text";color:var(--gold);text-shadow:0 2px 6px rgba(0,0,0,.9)}
+.btn{display:inline-block;padding:15px 26px;border-radius:2px;background:var(--gold);color:#1a1408;font-weight:600;text-decoration:none}
+.btn:hover{background:#e7c886}
+.btn.ghost{background:transparent;color:var(--snow);box-shadow:inset 0 0 0 1px rgba(236,232,223,.4);margin-left:10px}
+.btn.ghost:hover{box-shadow:inset 0 0 0 1px var(--gold)}
+section{padding:112px 0}
+h2{font-size:clamp(38px,5vw,60px);margin-bottom:24px}
+.lead{max-width:62ch;color:var(--mist);margin:0 0 48px}
+/* work */
+.film{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:40px;align-items:start}
+.player{position:relative;background:#000;aspect-ratio:16/9}
+.player video{width:100%;height:100%;display:block}
+.film h3{font-size:36px;margin-bottom:8px}
+.film .ep{color:var(--mist);font-size:15px;margin:0 0 18px}
+.film p{color:var(--mist);margin:0 0 14px;max-width:46ch}
+.made{margin:22px 0 0;padding:18px 0 0;border-top:1px solid var(--line);font-size:15px;color:var(--mist)}
+.made b{color:var(--snow);font-weight:500}
+.frames{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:40px}
+.frames img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.more{margin-top:34px;color:var(--mist)}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(5,1fr);gap:22px;margin:0;padding:0;list-style:none}
+.gallery button{all:unset;cursor:pointer;display:block;width:100%}
+.gallery img{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;transition:filter .2s}
+.gallery button:hover img,.gallery button:focus-visible img{filter:brightness(1.12)}
+.gallery button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.gallery h3{font-size:24px;margin:14px 0 6px}
+.gallery p{margin:0;color:var(--mist);font-size:15px;line-height:1.5}
+.gallery .len{color:var(--mist);font-size:14px;margin-top:8px}
+dialog{border:0;padding:0;background:#000;width:min(1100px,94vw);max-height:92vh}
+dialog::backdrop{background:rgba(6,9,16,.88)}
+dialog video{width:100%;display:block;max-height:84vh;background:#000}
+dialog .bar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 16px;background:var(--deep)}
+dialog .bar span{font:600 22px "Cormorant Garamond",serif;color:var(--snow)}
+dialog button.x{all:unset;cursor:pointer;color:var(--snow);font-size:15px;padding:6px 10px;box-shadow:inset 0 0 0 1px rgba(236,232,223,.35)}
+dialog button.x:focus-visible{outline:2px solid var(--gold)}
+@media (max-width:860px){.gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:28px;gap:16px;margin:0 -28px;padding:0 28px 8px}.gallery li{flex:0 0 62%;scroll-snap-align:start}}
+/* offer */
+.offer{background:var(--deep)}
+.rows{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:40px;padding:34px 0;border-bottom:1px solid var(--line)}
+.row h3{font-size:32px}
+.row p{margin:0;color:var(--mist);max-width:56ch}
+/* process */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s}
+.steps li{position:relative;padding:34px 24px 0 0;border-top:1px solid var(--line);counter-increment:s}
+.steps li:before{content:counter(s);position:absolute;top:-17px;left:0;width:34px;height:34px;border-radius:50%;background:var(--night);border:1px solid var(--gold);color:var(--gold);font:600 15px/32px "Golos Text";text-align:center}
+.steps h3{font-size:26px;margin-bottom:10px}
+.steps p{margin:0;color:var(--mist);font-size:16px}
+.note{margin-top:48px;color:var(--mist);max-width:62ch}
+/* contact */
+.contact{position:relative;padding:140px 0;background:linear-gradient(rgba(14,20,34,.86),rgba(14,20,34,.92)),url(../media/k24.jpg) center/cover}
+.contact h2{max-width:14ch}
+.mail{display:inline-block;font:500 clamp(20px,3vw,32px)/1.3 "Golos Text",sans-serif;color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(217,181,110,.4);margin:10px 0 30px;word-break:break-all}
+.mail:hover{border-color:var(--gold)}
+footer{padding:28px 0;color:var(--mist);font-size:14px;background:var(--deep)}
+@media (max-width:860px){.film,.row{grid-template-columns:1fr;gap:18px}.steps{grid-template-columns:1fr 1fr;row-gap:44px}.frames{grid-template-columns:1fr 1fr}section{padding:84px 0}}
+@media (max-width:520px){.hero .copy{top:46%}.sub{font-size:16px}.steps{grid-template-columns:1fr 1fr;column-gap:18px;row-gap:34px}.steps li{padding:26px 0 0}.steps li:before{width:28px;height:28px;top:-14px;font:600 13px/26px "Golos Text"}.steps h3{font-size:21px;margin-bottom:6px}.steps p{font-size:14px;line-height:1.5}.btn.ghost{margin:12px 0 0}.hero .shade{background:rgba(10,14,25,.6)}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.ep1{margin-top:72px;padding-top:56px;border-top:1px solid rgba(217,181,110,.35)}.ep1 .ep{margin-bottom:14px}.ep1 p:not(.ep){color:var(--mist)}.ep1+.frames{margin-top:24px}
+.contact .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.contact .cta .btn{margin:0;text-align:center}
+@media (max-width:520px){.contact .cta{flex-direction:column;max-width:300px}}
+.fmail{color:inherit;text-decoration:none;border-bottom:1px solid rgba(158,167,184,.35);display:inline-block;margin-top:6px}.fmail:hover{color:var(--gold)}
+h1,h2,h3{color:#e2c17f}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){h1,h2,h3{background:linear-gradient(180deg,#f6e3b4 0%,#e0bd78 55%,#c79a52 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;padding-bottom:.08em}}
+.ep1 .ep{color:var(--mist)}
+h1{max-width:16ch}
+h1,h2,h3{padding-right:.12em}
+h1{filter:drop-shadow(0 2px 10px rgba(0,0,0,.55))}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){h1{background:none;-webkit-text-fill-color:currentColor}h1 .g{background:linear-gradient(180deg,#f6e3b4 0%,#e0bd78 55%,#c79a52 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding-right:.06em;white-space:nowrap}}
+.rows h3,.steps h3{background:none!important;-webkit-text-fill-color:currentColor!important;color:var(--snow)!important}
+.rows h3{font-size:clamp(24px,3vw,32px)}
+.gallery h3{background:none!important;-webkit-text-fill-color:currentColor!important;color:var(--snow)!important}
+@media (max-width:700px){.hero:before,.hero:after{height:0}.hero .tag{top:22px}.hero{height:92svh}}
+.more-cta{margin:56px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;font:500 clamp(20px,2.4vw,26px)/1.3 "Golos Text";color:var(--snow)}
+@media (max-width:700px){.film>div:last-child{order:-1}.film .ep{margin-bottom:10px}.film>div:last-child p:not(.ep):last-child{margin-bottom:6px}}
+.btn:not(.ghost){background:linear-gradient(180deg,#f1d79c 0%,#d9b56e 60%,#c69b55 100%);box-shadow:0 6px 20px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,245,220,.6);border-radius:3px;letter-spacing:.01em}
+.btn:not(.ghost):hover{background:linear-gradient(180deg,#f6e2b0 0%,#e2c07c 60%,#cfa55e 100%)}
+.hero .btn{padding:12px 22px;font-size:15px;background:linear-gradient(180deg,rgba(241,215,156,.30),rgba(198,155,85,.22));color:#f3dca6;box-shadow:inset 0 0 0 1px rgba(226,193,127,.7),0 6px 20px rgba(0,0,0,.3);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);text-shadow:0 1px 2px rgba(0,0,0,.4)}
+.hero .btn:hover{background:linear-gradient(180deg,rgba(241,215,156,.42),rgba(198,155,85,.32));color:#fff3d6}
+section{padding:84px 0}.contact{padding:100px 0}
+@media (max-width:700px){section{padding:52px 0}.contact{padding:64px 0}.lead{margin-bottom:28px}h2{margin-bottom:16px}.ep1{margin-top:40px!important;padding-top:36px!important}.contact .cta{margin-top:22px}}
+.lang{position:absolute;z-index:4;top:calc(9vh + 14px);right:28px;display:flex;gap:4px}.lang a{font:600 13px/1 "Golos Text","Noto Sans Armenian",sans-serif;letter-spacing:.04em;color:rgba(236,232,223,.7);text-decoration:none;padding:8px 9px;border-radius:3px}.lang a:hover{color:#f3dca6}.lang a[aria-current]{color:#f3dca6;box-shadow:inset 0 0 0 1px rgba(226,193,127,.6)}@media (max-width:700px){.lang{top:12px;right:16px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <video id="hv" autoplay muted loop playsinline poster="../media/hero.jpg?2"><source src="../media/hero.mp4?2" type="video/mp4"></video>
+  <div class="shade"></div>
+  
+  <nav class="lang"><a href="/" hreflang="ru">RU</a><a href="/hy/" hreflang="hy">ՀԱՅ</a><a href="/en/" aria-current="page" hreflang="en">EN</a></nav>
+  <span class="tag">@narek.ghazaryan.ai</span>
+  <div class="copy"><div class="wrap">
+    <h1><span class="g">AI animated films</span> <span class="g">for brands</span></h1>
+    <p>I write the story and the script and direct the film, then bring it to life with artificial intelligence. From the idea in your head to a finished film.</p>
+    <a class="btn" href="#contact">Discuss a project</a>
+  </div></div>
+</header>
+
+<main>
+<section id="work"><div class="wrap">
+  <h2>Animated series “The Unspoken”</h2>
+  <p class="lead">My animated series set in New York in 1924. The story, script and direction are mine, and artificial intelligence helps me bring it to life. New episodes come out as they are ready. The episodes are in Russian.</p>
+  <div class="film">
+    <div class="player"><video controls preload="none" playsinline poster="../media/za-steklom.jpg"><source src="../media/za-steklom.mp4" type="video/mp4"></video></div>
+    <div>
+      <h3>“Behind the Glass”</h3>
+      <p class="ep">Season 1, episode 2. 2 minutes 30 seconds</p>
+      <p>A mobster comes to smash the window of a flower shop. The owner stands between him and the glass.</p>
+      <p>The characters speak with living voices, and the film has its own musical theme. People watch it to the end, like real cinema.</p>
+    </div>
+  </div>
+  <div class="frames">
+    <img src="../media/s2-ulica.jpg" alt="Morning street in New York, a car by the FIORE shop" loading="lazy">
+    <img src="../media/k12.jpg" alt="Dante by the window of the flower shop" loading="lazy">
+    <img src="../media/k24.jpg" alt="Lucia by the shop window at night" loading="lazy">
+    <img src="../media/s2-dante.jpg" alt="Dante in the snow at night" loading="lazy">
+    <img src="../media/k17.jpg" alt="The driver waits in the car by the FIORE shop" loading="lazy">
+    <img src="../media/s2-sledy.jpg" alt="Dante walks through the snow to the car" loading="lazy">
+  </div>
+  <div class="film ep1">
+    <div class="player"><video controls preload="none" playsinline poster="../media/seryozhka.jpg"><source src="../media/seryozhka.mp4" type="video/mp4"></video></div>
+    <div>
+      <h3>“The Earring”</h3>
+      <p class="ep">Season 1, episode 1. 1 minute 25 seconds</p>
+      <p>A man who can’t talk about his feelings gives the woman he loves a piece of jewelry. The earrings, the necklace and the box are shot in close-up, like an ad for a jewelry brand.</p>
+    </div>
+  </div>
+  <div class="frames">
+    <img src="../media/s1-lavka.jpg" alt="The Aurelune jewelry shop at night" loading="lazy">
+    <img src="../media/s1-futlyar.jpg" alt="A velvet box on the table" loading="lazy">
+    <img src="../media/s1-podarok.jpg" alt="Lucia opens the box" loading="lazy">
+    <img src="../media/s1-serga.jpg" alt="Dante puts the earring on her" loading="lazy">
+    <img src="../media/s1-kole.jpg" alt="Dante fastens the necklace" loading="lazy">
+    <img src="../media/s1-kulon.jpg" alt="The pendant in close-up" loading="lazy">
+  </div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>Other films</h2>
+  <p class="lead">Myths from around the world and one comedy. Tap a cover to watch. The films are in Russian.</p>
+  <ul class="gallery">
+    <li><button data-v="../media/faraon.mp4" data-t="The Pharaoh’s Heart"><img src="../media/faraon-cover.jpg" alt="Cover of the film «The Pharaoh’s Heart»" loading="lazy"></button><h3>The Pharaoh’s Heart</h3><p>You can’t take gold into the afterlife, only your heart. A film based on Egyptian mythology.</p><p class="len">2 min 12 s</p></li>
+    <li><button data-v="../media/ara.mp4" data-t="Ara the Beautiful and Shamiram"><img src="../media/ara-cover.jpg" alt="Cover of the film «Ara the Beautiful and Shamiram»" loading="lazy"></button><h3>Ara the Beautiful and Shamiram</h3><p>Love can’t be won with an army, and it can’t be faked. A tragic love story from Armenian mythology.</p><p class="len">2 min 9 s</p></li>
+    <li><button data-v="../media/thor.mp4" data-t="How Thor Lost His Hammer"><img src="../media/thor-cover.jpg" alt="Cover of the film «How Thor Lost His Hammer»" loading="lazy"></button><h3>How Thor Lost His Hammer</h3><p>A comedy about the day Thor lost his hammer and had to dress up as a bride.</p><p class="len">3 min 27 s</p></li>
+    <li><button data-v="../media/granat.mp4" data-t="Six Pomegranate Seeds"><img src="../media/granat-cover.jpg" alt="Cover of the film «Six Pomegranate Seeds»" loading="lazy"></button><h3>Six Pomegranate Seeds</h3><p>Winter is just a mother waiting for her daughter. The myth of Persephone from Greek mythology.</p><p class="len">1 min 28 s</p></li>
+    <li><button data-v="../media/sigyn.mp4" data-t="Sigyn"><img src="../media/sigyn-cover.jpg" alt="Cover of the film «Sigyn»" loading="lazy"></button><h3>Sigyn</h3><p>Loyalty isn’t never leaving. It’s coming back. A film about the most loyal wife in Norse mythology.</p><p class="len">1 min 30 s</p></li>
+  </ul>
+</div></section>
+
+<section class="offer"><div class="wrap">
+  <h2>An animated film for your business</h2>
+  <p class="lead">Not just moving pictures, but a story with characters that people watch to the end.</p>
+  <div class="rows">
+    <div class="row"><h3>Advertising film</h3><p>A short 1–2 minute film where your product or place becomes part of the story. A jewelry store, a café, a restaurant, a flower shop: the characters come to you, and the viewer remembers.</p></div>
+    <div class="row"><h3>Videos for marketplaces and social media</h3><p>Vertical 15–40 second videos for Reels, TikTok and product pages: one character, a clear hook in the first seconds, your product in the frame.</p></div>
+    <div class="row"><h3>A series for your brand</h3><p>Your own recurring characters and episodes released on a regular schedule. Viewers wait for the next one and grow attached to your brand.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>How a film is born</h2>
+  <p class="lead">At every step you see the result and make changes before I move on to the next one.</p>
+  <ol class="steps">
+    <li><h3>Script</h3><p>We talk through your goal and audience, then I write the story and the dialogue.</p></li>
+    <li><h3>Characters and frames</h3><p>I create the characters and frames with AI. You approve the images before animation starts.</p></li>
+    <li><h3>Animation and voices</h3><p>I animate the frames, give the characters voices, and add a narrator, music and sound.</p></li>
+    <li><h3>Editing</h3><p>I put together the film, subtitles and cover, and deliver files for every platform.</p></li>
+  </ol>
+  <p class="note">The price depends on the length and complexity of the story. I’ll give you a quote after a short conversation about your project.</p>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <h2>Tell me about your idea</h2>
+  <div class="cta">
+    <a class="btn" href="https://www.instagram.com/narek.ghazaryan.ai/" target="_blank" rel="noopener">Message me on Instagram</a>
+    <a class="btn ghost" href="mailto:narekghazaryan0525@icloud.com">Send an email</a>
+  </div>
+</div></section>
+</main>
+<dialog id="dlg" aria-label="Watch the film"><div class="bar"><span id="dt"></span><button class="x" id="dx">Close</button></div><video id="dv" controls playsinline></video></dialog>
+<footer><div class="wrap">Narek Ghazaryan, AI Creator. Yerevan, <span id="yr">2026</span><br><a class="fmail" href="mailto:narekghazaryan0525@icloud.com">narekghazaryan0525@icloud.com</a></div><script>try{document.getElementById("yr").textContent=new Date().getFullYear()}catch(e){}</script></footer>
+<script>
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){const v=document.getElementById('hv');v.removeAttribute('autoplay');v.pause()}
+const d=document.getElementById('dlg'),dv=document.getElementById('dv');
+document.querySelectorAll('.gallery button').forEach(b=>b.addEventListener('click',()=>{dv.src=b.dataset.v;document.getElementById('dt').textContent=b.dataset.t;d.showModal();dv.play().catch(()=>{})}));
+document.getElementById('dx').onclick=()=>d.close();
+d.addEventListener('close',()=>{dv.pause();dv.removeAttribute('src');dv.load()});
+d.addEventListener('click',e=>{if(e.target===d)d.close()});
+</script>
+</body>
+</html>

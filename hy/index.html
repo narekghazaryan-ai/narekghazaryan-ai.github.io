@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Նարեկ Ղազարյան — AI մուլտֆիլմեր բրենդների համար</title>
+<meta name="description" content="Նարեկ Ղազարյան (Narek Ghazaryan), AI ռեժիսոր Երևանից։ Գովազդային AI մուլտֆիլմեր բրենդների և բիզնեսի համար՝ սյուժե, սցենար, ձայներ և երաժշտություն, ամեն ինչ մեկ տեղում։">
+<link rel="alternate" hreflang="ru" href="https://narekghazaryan-ai.github.io/">
+<link rel="alternate" hreflang="hy" href="https://narekghazaryan-ai.github.io/hy/">
+<link rel="alternate" hreflang="en" href="https://narekghazaryan-ai.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://narekghazaryan-ai.github.io/">
+<link rel="canonical" href="https://narekghazaryan-ai.github.io/hy/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Narek Ghazaryan","alternateName":["Нарек Казарян","Նարեկ Ղազարյան"],"jobTitle":"AI Creator","address":{"@type":"PostalAddress","addressLocality":"Yerevan","addressCountry":"AM"},"url":"https://narekghazaryan-ai.github.io/","email":"mailto:narekghazaryan0525@icloud.com","sameAs":["https://www.instagram.com/narek.ghazaryan.ai/"]}</script>
+<meta property="og:title" content="Նարեկ Ղազարյան — AI մուլտֆիլմեր բրենդների համար">
+<meta property="og:description" content="Սցենար, հերոսներ, անիմացիա, ձայներ և երաժշտություն։ Ամեն ինչ մեկ տեղում։">
+<meta property="og:image" content="https://narekghazaryan-ai.github.io/media/hero.jpg?2">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--night:#141c2e;--deep:#0e1422;--snow:#ece8df;--mist:#9ea7b8;--gold:#d9b56e;--brick:#9a4a36;--line:rgba(236,232,223,.14)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--snow);font:400 17px/1.6 "Golos Text",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+/* hero: a film frame */
+.hero{position:relative;height:100svh;min-height:560px;background:#000;overflow:hidden}
+.hero video,.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:before,.hero:after{content:"";position:absolute;left:0;right:0;height:9vh;background:#000;z-index:2}
+.hero:before{top:0}.hero:after{bottom:0}
+.hero .shade{position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(10,14,25,.82) 0%,rgba(10,14,25,.35) 55%,rgba(10,14,25,0) 80%)}
+.hero .tag{position:absolute;top:calc(9vh + 22px);left:28px;z-index:3;font:500 15px/1 "Golos Text";color:rgba(236,232,223,.55)}
+.hero .copy{position:absolute;z-index:3;left:0;right:0;top:42%;transform:translateY(-50%)}
+.hero h1{font-size:clamp(44px,6.4vw,92px);max-width:13ch;text-wrap:balance}
+.hero p{max-width:30ch;font-size:clamp(17px,2vw,21px);color:rgba(236,232,223,.86);margin:22px 0 32px}
+.sub{position:absolute;z-index:3;left:0;right:0;bottom:calc(9vh + 26px);text-align:center;padding:0 24px;font:italic 500 clamp(17px,2.3vw,26px)/1.3 "Golos Text";color:var(--gold);text-shadow:0 2px 6px rgba(0,0,0,.9)}
+.btn{display:inline-block;padding:15px 26px;border-radius:2px;background:var(--gold);color:#1a1408;font-weight:600;text-decoration:none}
+.btn:hover{background:#e7c886}
+.btn.ghost{background:transparent;color:var(--snow);box-shadow:inset 0 0 0 1px rgba(236,232,223,.4);margin-left:10px}
+.btn.ghost:hover{box-shadow:inset 0 0 0 1px var(--gold)}
+section{padding:112px 0}
+h2{font-size:clamp(38px,5vw,60px);margin-bottom:24px}
+.lead{max-width:62ch;color:var(--mist);margin:0 0 48px}
+/* work */
+.film{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:40px;align-items:start}
+.player{position:relative;background:#000;aspect-ratio:16/9}
+.player video{width:100%;height:100%;display:block}
+.film h3{font-size:36px;margin-bottom:8px}
+.film .ep{color:var(--mist);font-size:15px;margin:0 0 18px}
+.film p{color:var(--mist);margin:0 0 14px;max-width:46ch}
+.made{margin:22px 0 0;padding:18px 0 0;border-top:1px solid var(--line);font-size:15px;color:var(--mist)}
+.made b{color:var(--snow);font-weight:500}
+.frames{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:40px}
+.frames img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.more{margin-top:34px;color:var(--mist)}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(5,1fr);gap:22px;margin:0;padding:0;list-style:none}
+.gallery button{all:unset;cursor:pointer;display:block;width:100%}
+.gallery img{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;transition:filter .2s}
+.gallery button:hover img,.gallery button:focus-visible img{filter:brightness(1.12)}
+.gallery button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.gallery h3{font-size:24px;margin:14px 0 6px}
+.gallery p{margin:0;color:var(--mist);font-size:15px;line-height:1.5}
+.gallery .len{color:var(--mist);font-size:14px;margin-top:8px}
+dialog{border:0;padding:0;background:#000;width:min(1100px,94vw);max-height:92vh}
+dialog::backdrop{background:rgba(6,9,16,.88)}
+dialog video{width:100%;display:block;max-height:84vh;background:#000}
+dialog .bar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 16px;background:var(--deep)}
+dialog .bar span{font:600 22px "Cormorant Garamond",serif;color:var(--snow)}
+dialog button.x{all:unset;cursor:pointer;color:var(--snow);font-size:15px;padding:6px 10px;box-shadow:inset 0 0 0 1px rgba(236,232,223,.35)}
+dialog button.x:focus-visible{outline:2px solid var(--gold)}
+@media (max-width:860px){.gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:28px;gap:16px;margin:0 -28px;padding:0 28px 8px}.gallery li{flex:0 0 62%;scroll-snap-align:start}}
+/* offer */
+.offer{background:var(--deep)}
+.rows{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:40px;padding:34px 0;border-bottom:1px solid var(--line)}
+.row h3{font-size:32px}
+.row p{margin:0;color:var(--mist);max-width:56ch}
+/* process */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s}
+.steps li{position:relative;padding:34px 24px 0 0;border-top:1px solid var(--line);counter-increment:s}
+.steps li:before{content:counter(s);position:absolute;top:-17px;left:0;width:34px;height:34px;border-radius:50%;background:var(--night);border:1px solid var(--gold);color:var(--gold);font:600 15px/32px "Golos Text";text-align:center}
+.steps h3{font-size:26px;margin-bottom:10px}
+.steps p{margin:0;color:var(--mist);font-size:16px}
+.note{margin-top:48px;color:var(--mist);max-width:62ch}
+/* contact */
+.contact{position:relative;padding:140px 0;background:linear-gradient(rgba(14,20,34,.86),rgba(14,20,34,.92)),url(../media/k24.jpg) center/cover}
+.contact h2{max-width:14ch}
+.mail{display:inline-block;font:500 clamp(20px,3vw,32px)/1.3 "Golos Text",sans-serif;color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(217,181,110,.4);margin:10px 0 30px;word-break:break-all}
+.mail:hover{border-color:var(--gold)}
+footer{padding:28px 0;color:var(--mist);font-size:14px;background:var(--deep)}
+@media (max-width:860px){.film,.row{grid-template-columns:1fr;gap:18px}.steps{grid-template-columns:1fr 1fr;row-gap:44px}.frames{grid-template-columns:1fr 1fr}section{padding:84px 0}}
+@media (max-width:520px){.hero .copy{top:46%}.sub{font-size:16px}.steps{grid-template-columns:1fr 1fr;column-gap:18px;row-gap:34px}.steps li{padding:26px 0 0}.steps li:before{width:28px;height:28px;top:-14px;font:600 13px/26px "Golos Text"}.steps h3{font-size:21px;margin-bottom:6px}.steps p{font-size:14px;line-height:1.5}.btn.ghost{margin:12px 0 0}.hero .shade{background:rgba(10,14,25,.6)}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.ep1{margin-top:72px;padding-top:56px;border-top:1px solid rgba(217,181,110,.35)}.ep1 .ep{margin-bottom:14px}.ep1 p:not(.ep){color:var(--mist)}.ep1+.frames{margin-top:24px}
+.contact .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.contact .cta .btn{margin:0;text-align:center}
+@media (max-width:520px){.contact .cta{flex-direction:column;max-width:300px}}
+.fmail{color:inherit;text-decoration:none;border-bottom:1px solid rgba(158,167,184,.35);display:inline-block;margin-top:6px}.fmail:hover{color:var(--gold)}
+h1,h2,h3{color:#e2c17f}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){h1,h2,h3{background:linear-gradient(180deg,#f6e3b4 0%,#e0bd78 55%,#c79a52 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;padding-bottom:.08em}}
+.ep1 .ep{color:var(--mist)}
+h1{max-width:16ch}
+h1,h2,h3{padding-right:.12em}
+h1{filter:drop-shadow(0 2px 10px rgba(0,0,0,.55))}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){h1{background:none;-webkit-text-fill-color:currentColor}h1 .g{background:linear-gradient(180deg,#f6e3b4 0%,#e0bd78 55%,#c79a52 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding-right:.06em;white-space:nowrap}}
+.rows h3,.steps h3{background:none!important;-webkit-text-fill-color:currentColor!important;color:var(--snow)!important}
+.rows h3{font-size:clamp(24px,3vw,32px)}
+.gallery h3{background:none!important;-webkit-text-fill-color:currentColor!important;color:var(--snow)!important}
+@media (max-width:700px){.hero:before,.hero:after{height:0}.hero .tag{top:22px}.hero{height:92svh}}
+.more-cta{margin:56px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;font:500 clamp(20px,2.4vw,26px)/1.3 "Golos Text";color:var(--snow)}
+@media (max-width:700px){.film>div:last-child{order:-1}.film .ep{margin-bottom:10px}.film>div:last-child p:not(.ep):last-child{margin-bottom:6px}}
+.btn:not(.ghost){background:linear-gradient(180deg,#f1d79c 0%,#d9b56e 60%,#c69b55 100%);box-shadow:0 6px 20px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,245,220,.6);border-radius:3px;letter-spacing:.01em}
+.btn:not(.ghost):hover{background:linear-gradient(180deg,#f6e2b0 0%,#e2c07c 60%,#cfa55e 100%)}
+.hero .btn{padding:12px 22px;font-size:15px;background:linear-gradient(180deg,rgba(241,215,156,.30),rgba(198,155,85,.22));color:#f3dca6;box-shadow:inset 0 0 0 1px rgba(226,193,127,.7),0 6px 20px rgba(0,0,0,.3);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);text-shadow:0 1px 2px rgba(0,0,0,.4)}
+.hero .btn:hover{background:linear-gradient(180deg,rgba(241,215,156,.42),rgba(198,155,85,.32));color:#fff3d6}
+section{padding:84px 0}.contact{padding:100px 0}
+@media (max-width:700px){section{padding:52px 0}.contact{padding:64px 0}.lead{margin-bottom:28px}h2{margin-bottom:16px}.ep1{margin-top:40px!important;padding-top:36px!important}.contact .cta{margin-top:22px}}
+.lang{position:absolute;z-index:4;top:calc(9vh + 14px);right:28px;display:flex;gap:4px}.lang a{font:600 13px/1 "Golos Text","Noto Sans Armenian",sans-serif;letter-spacing:.04em;color:rgba(236,232,223,.7);text-decoration:none;padding:8px 9px;border-radius:3px}.lang a:hover{color:#f3dca6}.lang a[aria-current]{color:#f3dca6;box-shadow:inset 0 0 0 1px rgba(226,193,127,.6)}@media (max-width:700px){.lang{top:12px;right:16px}}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Armenian:wght@400;500;600&family=Noto+Serif+Armenian:wght@500;600&display=swap" rel="stylesheet">
+<style>body,p,a,li,button,span,footer,dialog{font-family:"Noto Sans Armenian","Golos Text",system-ui,sans-serif!important}h1,h2,h3,h1 *,h2 *{font-family:"Noto Serif Armenian","Cormorant Garamond",serif!important;font-weight:500!important;letter-spacing:0!important}.hero h1{font-size:clamp(34px,5.2vw,76px)!important}h2{font-size:clamp(28px,3.6vw,46px)!important}.film h3{font-size:28px!important}</style>
+</head>
+<body>
+<header class="hero">
+  <video id="hv" autoplay muted loop playsinline poster="../media/hero.jpg?2"><source src="../media/hero.mp4?2" type="video/mp4"></video>
+  <div class="shade"></div>
+  
+  <nav class="lang"><a href="/" hreflang="ru">RU</a><a href="/hy/" aria-current="page" hreflang="hy">ՀԱՅ</a><a href="/en/" hreflang="en">EN</a></nav>
+  <span class="tag">@narek.ghazaryan.ai</span>
+  <div class="copy"><div class="wrap">
+    <h1><span class="g">AI մուլտֆիլմեր</span> <span class="g">բրենդների համար</span></h1>
+    <p>Գրում եմ սյուժեն ու սցենարը, ռեժիսորն էլ ես եմ, իսկ մուլտֆիլմը կենդանացնում եմ արհեստական բանականության օգնությամբ։ Մտքում եղած գաղափարից մինչև պատրաստի մուլտֆիլմ։</p>
+    <a class="btn" href="#contact">Քննարկել նախագիծը</a>
+  </div></div>
+</header>
+
+<main>
+<section id="work"><div class="wrap">
+  <h2>Մուլտսերիալ «Չասվածը»</h2>
+  <p class="lead">Իմ մուլտսերիալը 1924 թվականի Նյու Յորքի մասին է։ Սյուժեն, սցենարն ու ռեժիսուրան իմն են, իսկ կենդանացնել ինձ օգնում է արհեստական բանականությունը։ Նոր սերիաները դուրս են գալիս, երբ պատրաստ են լինում։ Սերիաները ռուսերեն են։</p>
+  <div class="film">
+    <div class="player"><video controls preload="none" playsinline poster="../media/za-steklom.jpg"><source src="../media/za-steklom.mp4" type="video/mp4"></video></div>
+    <div>
+      <h3>«Ապակու հետևում»</h3>
+      <p class="ep">Սեզոն 1, սերիա 2։ 2 րոպե 30 վայրկյան</p>
+      <p>Մաֆիայից մի մարդ գալիս է ծաղկի խանութի ցուցափեղկը ջարդելու։ Խանութի տերը կանգնում է նրա ու ապակու միջև։</p>
+      <p>Հերոսները խոսում են կենդանի ձայներով, ֆիլմն ունի իր երաժշտական թեման։ Այն նայում են մինչև վերջ, ինչպես իսկական կինո։</p>
+    </div>
+  </div>
+  <div class="frames">
+    <img src="../media/s2-ulica.jpg" alt="Նյու Յորքի առավոտյան փողոց, մեքենան FIORE խանութի մոտ" loading="lazy">
+    <img src="../media/k12.jpg" alt="Դանտեն ծաղկի խանութում՝ ցուցափեղկի մոտ" loading="lazy">
+    <img src="../media/k24.jpg" alt="Լյուչիան գիշերային ցուցափեղկի մոտ" loading="lazy">
+    <img src="../media/s2-dante.jpg" alt="Դանտեն գիշերը՝ ձյան տակ" loading="lazy">
+    <img src="../media/k17.jpg" alt="Վարորդը սպասում է մեքենայում՝ FIORE խանութի մոտ" loading="lazy">
+    <img src="../media/s2-sledy.jpg" alt="Դանտեն ձյան միջով գնում է դեպի մեքենան" loading="lazy">
+  </div>
+  <div class="film ep1">
+    <div class="player"><video controls preload="none" playsinline poster="../media/seryozhka.jpg"><source src="../media/seryozhka.mp4" type="video/mp4"></video></div>
+    <div>
+      <h3>«Ականջօղը»</h3>
+      <p class="ep">Սեզոն 1, սերիա 1։ 1 րոպե 25 վայրկյան</p>
+      <p>Տղամարդը, որ չի կարողանում խոսել իր զգացմունքների մասին, սիրելիին զարդեր է նվիրում։ Ականջօղերը, վզնոցն ու տուփը նկարահանված են խոշոր պլանով, ինչպես ոսկերչական բրենդի գովազդում։</p>
+    </div>
+  </div>
+  <div class="frames">
+    <img src="../media/s1-lavka.jpg" alt="Aurelune ոսկերչական խանութը գիշերը" loading="lazy">
+    <img src="../media/s1-futlyar.jpg" alt="Թավշյա տուփը սեղանին" loading="lazy">
+    <img src="../media/s1-podarok.jpg" alt="Լյուչիան բացում է տուփը" loading="lazy">
+    <img src="../media/s1-serga.jpg" alt="Դանտեն ականջօղն է դնում" loading="lazy">
+    <img src="../media/s1-kole.jpg" alt="Դանտեն վզնոցն է կապում" loading="lazy">
+    <img src="../media/s1-kulon.jpg" alt="Կախազարդը խոշոր պլանով" loading="lazy">
+  </div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>Այլ մուլտֆիլմեր</h2>
+  <p class="lead">Տարբեր ժողովուրդների առասպելներ և մեկ կատակերգություն։ Սեղմեք շապիկին, որ դիտեք։ Մուլտֆիլմերը ռուսերեն են։</p>
+  <ul class="gallery">
+    <li><button data-v="../media/faraon.mp4" data-t="Փարավոնի սիրտը"><img src="../media/faraon-cover.jpg" alt="Մուլտֆիլմի շապիկը՝ «Փարավոնի սիրտը»" loading="lazy"></button><h3>Փարավոնի սիրտը</h3><p>Ոսկին այն աշխարհ չես տանի, միայն սիրտդ։ Մուլտֆիլմ եգիպտական դիցաբանությունից։</p><p class="len">2 րոպե 12 վրկ</p></li>
+    <li><button data-v="../media/ara.mp4" data-t="Արա Գեղեցիկ և Շամիրամ"><img src="../media/ara-cover.jpg" alt="Մուլտֆիլմի շապիկը՝ «Արա Գեղեցիկ և Շամիրամ»" loading="lazy"></button><h3>Արա Գեղեցիկ և Շամիրամ</h3><p>Սերը զորքով չես նվաճի ու չես կեղծի։ Սիրո ողբերգական պատմություն հայկական դիցաբանությունից։</p><p class="len">2 րոպե 9 վրկ</p></li>
+    <li><button data-v="../media/thor.mp4" data-t="Ինչպես Թորը կորցրեց իր մուրճը"><img src="../media/thor-cover.jpg" alt="Մուլտֆիլմի շապիկը՝ «Ինչպես Թորը կորցրեց իր մուրճը»" loading="lazy"></button><h3>Ինչպես Թորը կորցրեց իր մուրճը</h3><p>Կատակերգություն այն մասին, թե ինչպես Թորը մի օր կորցրեց իր մուրճը, ու ստիպված եղավ հարսի շոր հագնել։</p><p class="len">3 րոպե 27 վրկ</p></li>
+    <li><button data-v="../media/granat.mp4" data-t="Նռան վեց հատիկ"><img src="../media/granat-cover.jpg" alt="Մուլտֆիլմի շապիկը՝ «Նռան վեց հատիկ»" loading="lazy"></button><h3>Նռան վեց հատիկ</h3><p>Ձմեռը պարզապես մայր է, որ սպասում է իր աղջկան։ Պերսեփոնեի առասպելը հունական դիցաբանությունից։</p><p class="len">1 րոպե 28 վրկ</p></li>
+    <li><button data-v="../media/sigyn.mp4" data-t="Սիգյուն"><img src="../media/sigyn-cover.jpg" alt="Մուլտֆիլմի շապիկը՝ «Սիգյուն»" loading="lazy"></button><h3>Սիգյուն</h3><p>Հավատարմությունը չհեռանալը չէ, այլ վերադառնալը։ Մուլտֆիլմ սկանդինավյան դիցաբանության ամենահավատարիմ կնոջ մասին։</p><p class="len">1 րոպե 30 վրկ</p></li>
+  </ul>
+</div></section>
+
+<section class="offer"><div class="wrap">
+  <h2>Մուլտֆիլմ ձեր բիզնեսի համար</h2>
+  <p class="lead">Ոչ թե պարզապես շարժվող նկարներ, այլ հերոսներով պատմություն, որը նայում են մինչև վերջ։</p>
+  <div class="rows">
+    <div class="row"><h3>Գովազդային մուլտֆիլմ</h3><p>1–2 րոպեանոց կարճ ֆիլմ, որտեղ ձեր ապրանքը կամ վայրը դառնում է պատմության մասը։ Ոսկերչական սրահ, սրճարան, ռեստորան, ծաղկի խանութ․ հերոսները գալիս են ձեզ մոտ, իսկ դիտողը հիշում է։</p></div>
+    <div class="row"><h3>Տեսահոլովակներ մարքեթփլեյսների և սոցցանցերի համար</h3><p>15–40 վայրկյանանոց ուղղահայաց տեսանյութեր Reels-ի, TikTok-ի և ապրանքի էջերի համար․ մեկ հերոս, առաջին վայրկյաններից գրավող սկիզբ, ձեր ապրանքը կադրում։</p></div>
+    <div class="row"><h3>Մուլտսերիալ ձեր բրենդի համար</h3><p>Ձեր սեփական հերոսները և պարբերաբար դուրս եկող սերիաներ։ Դիտողները սպասում են շարունակությանը և կապվում ձեր բրենդին։</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Ինչպես է ծնվում ֆիլմը</h2>
+  <p class="lead">Ամեն քայլից հետո տեսնում եք արդյունքը և ուղղումներ անում, մինչև կանցնեմ հաջորդին։</p>
+  <ol class="steps">
+    <li><h3>Սցենար</h3><p>Քննարկում ենք նպատակը և լսարանը, ես գրում եմ պատմությունն ու հերոսների խոսքերը։</p></li>
+    <li><h3>Հերոսներ և կադրեր</h3><p>Ստեղծում եմ հերոսներին և կադրերը նեյրոցանցերով։ Նկարը հաստատում եք մինչև անիմացիան։</p></li>
+    <li><h3>Անիմացիա և ձայներ</h3><p>Կենդանացնում եմ կադրերը, հերոսներին ձայն եմ տալիս, ավելացնում պատմողի ձայն, երաժշտություն և ձայնային էֆեկտներ։</p></li>
+    <li><h3>Մոնտաժ</h3><p>Հավաքում եմ ֆիլմը, ենթագրերը և շապիկը, տալիս եմ ֆայլեր բոլոր հարթակների համար։</p></li>
+  </ol>
+  <p class="note">Գինը կախված է պատմության երկարությունից և բարդությունից։ Կասեմ կարճ զրույցից հետո, երբ կհասկանամ ձեր խնդիրը։</p>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <h2>Պատմեք ձեր գաղափարի մասին</h2>
+  <div class="cta">
+    <a class="btn" href="https://www.instagram.com/narek.ghazaryan.ai/" target="_blank" rel="noopener">Գրել Instagram-ում</a>
+    <a class="btn ghost" href="mailto:narekghazaryan0525@icloud.com">Գրել էլ. փոստով</a>
+  </div>
+</div></section>
+</main>
+<dialog id="dlg" aria-label="Մուլտֆիլմի դիտում"><div class="bar"><span id="dt"></span><button class="x" id="dx">Փակել</button></div><video id="dv" controls playsinline></video></dialog>
+<footer><div class="wrap">Narek Ghazaryan, AI Creator. Yerevan, <span id="yr">2026</span><br><a class="fmail" href="mailto:narekghazaryan0525@icloud.com">narekghazaryan0525@icloud.com</a></div><script>try{document.getElementById("yr").textContent=new Date().getFullYear()}catch(e){}</script></footer>
+<script>
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){const v=document.getElementById('hv');v.removeAttribute('autoplay');v.pause()}
+const d=document.getElementById('dlg'),dv=document.getElementById('dv');
+document.querySelectorAll('.gallery button').forEach(b=>b.addEventListener('click',()=>{dv.src=b.dataset.v;document.getElementById('dt').textContent=b.dataset.t;d.showModal();dv.play().catch(()=>{})}));
+document.getElementById('dx').onclick=()=>d.close();
+d.addEventListener('close',()=>{dv.pause();dv.removeAttribute('src');dv.load()});
+d.addEventListener('click',e=>{if(e.target===d)d.close()});
+</script>
+</body>
+</html>
