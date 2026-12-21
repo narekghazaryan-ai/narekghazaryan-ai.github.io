@@ -87,6 +87,7 @@ footer{padding:28px 0;color:var(--mist);font-size:14px;background:var(--deep)}
 @media (max-width:860px){.film,.row{grid-template-columns:1fr;gap:18px}.steps{grid-template-columns:1fr 1fr;row-gap:44px}.frames{grid-template-columns:1fr 1fr}.frames img:nth-child(3){display:none}section{padding:84px 0}}
 @media (max-width:520px){.hero .copy{top:46%}.sub{font-size:16px}.steps{grid-template-columns:1fr 1fr;column-gap:18px;row-gap:34px}.steps li{padding:26px 0 0}.steps li:before{width:28px;height:28px;top:-14px;font:600 13px/26px "Golos Text"}.steps h3{font-size:21px;margin-bottom:6px}.steps p{font-size:14px;line-height:1.5}.btn.ghost{margin:12px 0 0}.hero .shade{background:rgba(10,14,25,.6)}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.fmail{color:inherit;text-decoration:none;border-bottom:1px solid rgba(158,167,184,.35);display:inline-block;margin-top:6px}.fmail:hover{color:var(--gold)}
 </style>
 </head>
 <body>
@@ -163,7 +164,7 @@ footer{padding:28px 0;color:var(--mist);font-size:14px;background:var(--deep)}
 </div></section>
 </main>
 <dialog id="dlg" aria-label="Просмотр мультфильма"><div class="bar"><span id="dt"></span><button class="x" id="dx">Закрыть</button></div><video id="dv" controls playsinline></video></dialog>
-<footer><div class="wrap">Narek Ghazaryan, AI Creator. Yerevan, <span id="yr">2026</span></div><script>try{document.getElementById("yr").textContent=new Date().getFullYear()}catch(e){}</script></footer>
+<footer><div class="wrap">Narek Ghazaryan, AI Creator. Yerevan, <span id="yr">2026</span><br><a class="fmail" href="mailto:narekghazaryan0525@icloud.com">narekghazaryan0525@icloud.com</a></div><script>try{document.getElementById("yr").textContent=new Date().getFullYear()}catch(e){}</script></footer>
 <script>
 if(matchMedia('(prefers-reduced-motion: reduce)').matches){const v=document.getElementById('hv');v.removeAttribute('autoplay');v.pause()}
 const d=document.getElementById('dlg'),dv=document.getElementById('dv');
