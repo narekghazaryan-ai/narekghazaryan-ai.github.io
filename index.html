@@ -47,6 +47,24 @@ h2{font-size:clamp(38px,5vw,60px);margin-bottom:24px}
 .frames{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:40px}
 .frames img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
 .more{margin-top:34px;color:var(--mist)}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(5,1fr);gap:22px;margin:0;padding:0;list-style:none}
+.gallery button{all:unset;cursor:pointer;display:block;width:100%}
+.gallery img{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;transition:filter .2s}
+.gallery button:hover img,.gallery button:focus-visible img{filter:brightness(1.12)}
+.gallery button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.gallery h3{font-size:24px;margin:14px 0 6px}
+.gallery p{margin:0;color:var(--mist);font-size:15px;line-height:1.5}
+.gallery .len{color:var(--gold);font-size:14px;margin-top:8px}
+dialog{border:0;padding:0;background:#000;width:min(1100px,94vw);max-height:92vh}
+dialog::backdrop{background:rgba(6,9,16,.88)}
+dialog video{width:100%;display:block;max-height:84vh;background:#000}
+dialog .bar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 16px;background:var(--deep)}
+dialog .bar span{font:600 22px "Cormorant Garamond",serif;color:var(--snow)}
+dialog button.x{all:unset;cursor:pointer;color:var(--snow);font-size:15px;padding:6px 10px;box-shadow:inset 0 0 0 1px rgba(236,232,223,.35)}
+dialog button.x:focus-visible{outline:2px solid var(--gold)}
+@media (max-width:860px){.gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:28px;gap:16px;margin:0 -28px;padding:0 28px 8px}.gallery li{flex:0 0 62%;scroll-snap-align:start}}
 /* offer */
 .offer{background:var(--deep)}
 .rows{border-top:1px solid var(--line)}
@@ -102,7 +120,18 @@ footer{padding:28px 0;color:var(--mist);font-size:14px;background:var(--deep)}
     <img src="media/k17.jpg" alt="Водитель в машине ждёт у лавки FIORE" loading="lazy">
     <img src="media/k24.jpg" alt="Лючия у ночной витрины" loading="lazy">
   </div>
-  <p class="more">Другие мультфильмы — в <a href="https://www.instagram.com/narek.ghazaryan.ai/" target="_blank" rel="noopener">моём Instagram</a>.</p>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>Другие мультфильмы</h2>
+  <p class="lead">Мифы разных народов и одна комедия. Нажмите на обложку, чтобы посмотреть. Ещё больше работ — в <a href="https://www.instagram.com/narek.ghazaryan.ai/" target="_blank" rel="noopener">моём Instagram</a>.</p>
+  <ul class="gallery">
+    <li><button data-v="media/thor.mp4" data-t="Как Тор потерял молот"><img src="media/thor-cover.jpg" alt="Обложка мультфильма «Как Тор потерял молот»" loading="lazy"></button><h3>Как Тор потерял молот</h3><p>Комедия о том, как однажды Тор потерял свой молот и ему пришлось нарядиться невестой.</p><p class="len">3 мин 27 с</p></li>
+    <li><button data-v="media/faraon.mp4" data-t="Сердце фараона"><img src="media/faraon-cover.jpg" alt="Обложка мультфильма «Сердце фараона»" loading="lazy"></button><h3>Сердце фараона</h3><p>Золото в загробный мир не унесёшь, только сердце. Мультфильм по египетской мифологии.</p><p class="len">2 мин 12 с</p></li>
+    <li><button data-v="media/granat.mp4" data-t="Шесть зёрен граната"><img src="media/granat-cover.jpg" alt="Обложка мультфильма «Шесть зёрен граната»" loading="lazy"></button><h3>Шесть зёрен граната</h3><p>Зима — это просто мать, которая ждёт свою дочь. Миф о Персефоне по греческой мифологии.</p><p class="len">1 мин 28 с</p></li>
+    <li><button data-v="media/ara.mp4" data-t="Ара Прекрасный и Шамирам"><img src="media/ara-cover.jpg" alt="Обложка мультфильма «Ара Прекрасный и Шамирам»" loading="lazy"></button><h3>Ара Прекрасный и Шамирам</h3><p>Любовь не завоевать войском и не подделать. Трагическая история любви из армянской мифологии.</p><p class="len">2 мин 9 с</p></li>
+    <li><button data-v="media/sigyn.mp4" data-t="Сигюн"><img src="media/sigyn-cover.jpg" alt="Обложка мультфильма «Сигюн»" loading="lazy"></button><h3>Сигюн</h3><p>Верность — это не когда ты не уходишь, а когда возвращаешься. Мультфильм о самой верной жене в скандинавской мифологии.</p><p class="len">1 мин 30 с</p></li>
+  </ul>
 </div></section>
 
 <section class="offer"><div class="wrap">
@@ -133,9 +162,15 @@ footer{padding:28px 0;color:var(--mist);font-size:14px;background:var(--deep)}
   <a class="btn" href="https://www.instagram.com/narek.ghazaryan.ai/" target="_blank" rel="noopener">Написать в Instagram</a>
 </div></section>
 </main>
+<dialog id="dlg" aria-label="Просмотр мультфильма"><div class="bar"><span id="dt"></span><button class="x" id="dx">Закрыть</button></div><video id="dv" controls playsinline></video></dialog>
 <footer><div class="wrap">Нарек Казарян, AI-режиссёр. Ереван</div></footer>
 <script>
 if(matchMedia('(prefers-reduced-motion: reduce)').matches){const v=document.getElementById('hv');v.removeAttribute('autoplay');v.pause()}
+const d=document.getElementById('dlg'),dv=document.getElementById('dv');
+document.querySelectorAll('.gallery button').forEach(b=>b.addEventListener('click',()=>{dv.src=b.dataset.v;document.getElementById('dt').textContent=b.dataset.t;d.showModal();dv.play().catch(()=>{})}));
+document.getElementById('dx').onclick=()=>d.close();
+d.addEventListener('close',()=>{dv.pause();dv.removeAttribute('src');dv.load()});
+d.addEventListener('click',e=>{if(e.target===d)d.close()});
 </script>
 </body>
 </html>
